@@ -301,16 +301,11 @@ L3 页面（用户说"像 doubao / apple / stripe 那样"、"要有 3D"、"普�
 
 **黄金判据**：**每 1-2 屏必有一个 signature moment**。连续三屏只有 fade reveal 就不合格。
 
-**性能底线**：
-- 单页 WebGL scene ≤ 1 个
-- 移动端自动降级（见 scroll-story-patterns.md 性能章节）
-- `prefers-reduced-motion` 必须有完整降级路径
-
 **风格适配**：严格参照 `references/motion-library.md` 的「按风格 × 场景推荐组合」——Dark Editorial 不要用 GlitchText，Playful 不要用 Aurora，调性一致比酷炫重要。
 
 **性能底线**：
-- 单页重背景（WebGL）≤ 1 个
-- 移动端自动降级：重背景 → 静态渐变；3D 组件 → 2D
+- 单页 WebGL / 重背景 scene ≤ 1 个
+- 移动端自动降级：重背景 → 静态渐变；3D 组件 → 2D（见 scroll-story-patterns.md 性能章节）
 - Cursor 效果仅在 `matchMedia('(hover: hover)')` 下启用
 - 所有效果必须有 `prefers-reduced-motion` 降级路径
 
