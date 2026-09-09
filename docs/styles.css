@@ -17,7 +17,7 @@
   --text-1: #ebecef;
   --text-2: #c6c9d2;
   --text-3: #8d909c;
-  --text-4: #60636f;
+  --text-4: #7a7e8c;
 
   --accent-cool: #5EEAD4;
   --accent-cool-hover: #8CF5E3;
@@ -609,12 +609,12 @@ html[data-lang="en"] .lang-toggle .lang-en { color: var(--accent-cool); }
   background: linear-gradient(180deg, rgba(10,11,14,0.1) 0%, rgba(10,11,14,0.85) 80%);
   z-index: -1;
 }
-.rolling-card.card-1::before { background: radial-gradient(circle at 30% 35%, #5EEAD4 0%, transparent 48%), radial-gradient(circle at 72% 65%, #FB923C 0%, transparent 46%), #111217; }
-.rolling-card.card-2::before { background: radial-gradient(circle at 20% 30%, #F59E0B 0%, transparent 40%), radial-gradient(circle at 70% 70%, #EC4899 0%, transparent 45%), #111217; }
-.rolling-card.card-3::before { background: radial-gradient(circle at 30% 50%, #8B5CF6 0%, transparent 45%), radial-gradient(circle at 75% 50%, #5EEAD4 0%, transparent 40%), #111217; }
-.rolling-card.card-4::before { background: radial-gradient(circle at 30% 35%, #FB923C 0%, transparent 48%), radial-gradient(circle at 70% 60%, #FBBF24 0%, transparent 42%), #111217; }
-.rolling-card.card-5::before { background: radial-gradient(circle at 25% 40%, #10B981 0%, transparent 45%), radial-gradient(circle at 70% 55%, #3B82F6 0%, transparent 42%), #111217; }
-.rolling-card.card-6::before { background: radial-gradient(circle at 25% 40%, #5EEAD4 0%, transparent 42%), radial-gradient(circle at 75% 55%, #0EA5E9 0%, transparent 45%), #111217; }
+.rolling-card.card-1::before { background: radial-gradient(circle at 30% 35%, var(--accent-cool) 0%, transparent 48%), radial-gradient(circle at 72% 65%, var(--accent-warm) 0%, transparent 46%), #111217; }
+.rolling-card.card-2::before { background: radial-gradient(circle at 20% 30%, var(--accent-warm) 0%, transparent 40%), radial-gradient(circle at 70% 70%, #c084fc 0%, transparent 45%), #111217; }
+.rolling-card.card-3::before { background: radial-gradient(circle at 30% 50%, #c084fc 0%, transparent 45%), radial-gradient(circle at 75% 50%, var(--accent-cool) 0%, transparent 40%), #111217; }
+.rolling-card.card-4::before { background: radial-gradient(circle at 30% 35%, var(--accent-warm) 0%, transparent 48%), radial-gradient(circle at 70% 60%, var(--accent-cool) 0%, transparent 42%), #111217; }
+.rolling-card.card-5::before { background: radial-gradient(circle at 25% 40%, var(--accent-cool) 0%, transparent 45%), radial-gradient(circle at 70% 55%, #c084fc 0%, transparent 42%), #111217; }
+.rolling-card.card-6::before { background: radial-gradient(circle at 25% 40%, #c084fc 0%, transparent 42%), radial-gradient(circle at 75% 55%, var(--accent-warm) 0%, transparent 45%), #111217; }
 
 .rc-num { font: 500 11px/1 var(--font-mono); color: var(--text-4); letter-spacing: 0.14em; margin-bottom: var(--sp-3); }
 .rc-title {
@@ -772,16 +772,16 @@ html[data-lang="en"] .lang-toggle .lang-en { color: var(--accent-cool); }
   background: var(--surface-1);  /* 图片未加载时的占位色 */
   pointer-events: none;
 }
-.dome-card.sc-a { background: radial-gradient(circle at 30% 40%, #5EEAD4, transparent 50%), radial-gradient(circle at 70% 60%, #FB923C, transparent 45%), #111217; }
-.dome-card.sc-b { background: radial-gradient(circle at 30% 40%, #ECE7DE, transparent 40%), radial-gradient(circle at 70% 60%, #E8682A, transparent 45%), #2a2017; }
-.dome-card.sc-c { background: radial-gradient(circle at 50% 40%, #2563EB, transparent 45%), radial-gradient(circle at 50% 80%, #F59E0B, transparent 45%), #0e1523; }
-.dome-card.sc-d { background: radial-gradient(circle at 30% 40%, #C45C3C, transparent 45%), radial-gradient(circle at 70% 70%, #2C5F6E, transparent 40%), #201814; }
-.dome-card.sc-e { background: radial-gradient(circle at 50% 40%, #0066FF, transparent 35%), #0a0f17; }
-.dome-card.sc-f { background: radial-gradient(circle at 30% 40%, #00D4FF, transparent 45%), radial-gradient(circle at 70% 60%, #8B5CF6, transparent 40%), #0B0B0F; }
-.dome-card.sc-g { background: radial-gradient(circle at 30% 40%, #ECE7DE, transparent 45%), radial-gradient(circle at 70% 60%, #FDB874, transparent 45%), #2a2218; }
-.dome-card.sc-h { background: radial-gradient(circle at 30% 40%, #FF3366, transparent 45%), radial-gradient(circle at 70% 70%, #FFD700, transparent 45%), #251a10; }
-.dome-card.sc-i { background: radial-gradient(circle at 30% 40%, #A78BFA, transparent 50%), radial-gradient(circle at 70% 60%, #5EEAD4, transparent 40%), #1a1824; }
-.dome-card.sc-j { background: radial-gradient(circle at 30% 40%, #5B8C5A, transparent 45%), radial-gradient(circle at 70% 60%, #C4956A, transparent 45%), #1a1812; }
+.dome-card.sc-a { background: radial-gradient(circle at 30% 40%, var(--accent-cool), transparent 50%), radial-gradient(circle at 70% 60%, var(--accent-warm), transparent 45%), #111217; }
+.dome-card.sc-b { background: radial-gradient(circle at 30% 40%, var(--accent-warm), transparent 40%), radial-gradient(circle at 70% 60%, #c084fc, transparent 45%), #1a1420; }
+.dome-card.sc-c { background: radial-gradient(circle at 50% 40%, #c084fc, transparent 45%), radial-gradient(circle at 50% 80%, var(--accent-cool), transparent 45%), #14121e; }
+.dome-card.sc-d { background: radial-gradient(circle at 30% 40%, var(--accent-warm), transparent 45%), radial-gradient(circle at 70% 70%, var(--accent-cool), transparent 40%), #17181c; }
+.dome-card.sc-e { background: radial-gradient(circle at 50% 40%, var(--accent-cool), transparent 35%), #0e1717; }
+.dome-card.sc-f { background: radial-gradient(circle at 30% 40%, var(--accent-cool), transparent 45%), radial-gradient(circle at 70% 60%, #c084fc, transparent 40%), #12141c; }
+.dome-card.sc-g { background: radial-gradient(circle at 30% 40%, #c084fc, transparent 45%), radial-gradient(circle at 70% 60%, var(--accent-warm), transparent 45%), #1c1620; }
+.dome-card.sc-h { background: radial-gradient(circle at 30% 40%, var(--accent-warm), transparent 45%), radial-gradient(circle at 70% 70%, #c084fc, transparent 45%), #1f1712; }
+.dome-card.sc-i { background: radial-gradient(circle at 30% 40%, #c084fc, transparent 50%), radial-gradient(circle at 70% 60%, var(--accent-cool), transparent 40%), #161320; }
+.dome-card.sc-j { background: radial-gradient(circle at 30% 40%, var(--accent-cool), transparent 45%), radial-gradient(circle at 70% 60%, var(--accent-warm), transparent 45%), #141a17; }
 
 .dome-palette { display: none; }
 
@@ -1070,7 +1070,6 @@ html[data-lang="en"] .lang-toggle .lang-en { color: var(--accent-cool); }
   .reveal { opacity: 1; transform: none; }
   .key-gradient { animation: none; background-position: 0 0; }
   .gradient-blinds { display: none; }
-  .marquee-track { animation: none; }
 }
 
 /* ---------- Mobile ---------- */
